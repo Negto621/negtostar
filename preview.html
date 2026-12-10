@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1020" />
+    <link rel="icon" type="image/png" href="./public/negto-star-logo.png" />
+    <title>Negto Star — Music &amp; Beat Producer</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home"><img class="brand-logo" src="./public/negto-star-logo.png" alt="" />NEGTO STAR</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="mailto:negto621@gmail.com">Let&apos;s work <span class="arrow">↗</span></a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode"><span aria-hidden="true">☼</span></button>
+      <button class="music-toggle" id="music-toggle" type="button" aria-label="Turn light music on" aria-pressed="false" title="Turn light music on"><span aria-hidden="true">♫</span><span class="music-label">Off</span></button>
+      <span class="visually-hidden" id="music-status" role="status" aria-live="polite"></span>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT PRODUCER · AVAILABLE FOR PROJECTS</p>
+          <h1>Make it<br /><span>feel</span> something.</h1>
+          <p class="hero-intro">I&apos;m Negto Star — producer, songwriter, and sound chaser. I build records that stay with you.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#work">Explore the work <span>↓</span></a>
+            <a class="text-link" href="mailto:negto621@gmail.com">Book a session <span class="arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Animated piano roll with abstract sound artwork">
+          <div class="art-glow"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="piano-roll-panel" aria-hidden="true">
+            <div class="piano-roll-toolbar">
+              <span class="piano-roll-lights"><i></i><i></i><i></i></span>
+              <span>PIANO ROLL · PATTERN 01</span>
+              <span>120 BPM</span>
+            </div>
+            <div class="piano-roll-grid">
+              <i class="piano-note note-lilac"></i><i class="piano-note note-cyan"></i>
+              <i class="piano-note note-coral"></i><i class="piano-note note-blue"></i>
+              <i class="piano-note note-gold"></i><i class="piano-playhead"></i>
+            </div>
+          </div>
+          <div class="art-core"><span>NS</span></div>
+          <p class="art-caption">SOUND<br />IN MOTION</p><span class="art-index">001 — 025</span>
+        </div>
+        <div class="hero-meta"><span>PRODUCING FROM EVERYWHERE</span><a href="#work">SCROLL TO EXPLORE <span>↓</span></a></div>
+      </section>
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE SOUND SO FAR</p><h2>Selected work<span class="accent">.</span></h2></div>
+          <p class="section-note">Music artwork, branding, and visuals<br />from Negto Star.</p>
+        </div>
+        <div class="release-list">
+          <article class="release-card">
+            <span class="release-number">01</span>
+            <img class="release-cover" src="./public/work/fool-damage.webp" alt="Neon-lit car artwork with F.O.O.L Damage music visualization" />
+            <div class="release-info">
+              <h3>Fool Damage</h3><p>Music artwork</p><p class="release-price">$9.99</p>
+              <div class="payment-methods" aria-label="Accepted payment methods">
+                <button class="payment-method" type="button" data-payment="Crypto" data-product="Fool Damage" data-price="$9.99" data-image="./public/work/crypto-payment.png" aria-label="View Crypto payment details for Fool Damage"><span class="payment-method-logo"><img src="./public/work/crypto-payment.png" alt="" /></span><span>Crypto</span></button>
+                <button class="payment-method" type="button" data-payment="JazzCash" data-product="Fool Damage" data-price="$9.99" data-image="./public/work/jazzcash-payment.png" aria-label="View JazzCash payment details for Fool Damage"><span class="payment-method-logo"><img src="./public/work/jazzcash-payment.png" alt="" /></span><span>JazzCash</span></button>
+              </div>
+            </div>
+            <div class="track-player" role="group" aria-label="Fool Damage audio player">
+              <img class="track-player-cover" src="./public/work/fool-damage.webp" alt="" />
+              <div class="track-player-main">
+                <div class="track-player-heading">
+                  <div class="track-player-track"><span class="track-player-title">Fool Damage</span><span class="track-player-artist">Negto Star</span></div>
+                  <span class="track-player-mark" aria-hidden="true">♫</span>
+                </div>
+                <div class="track-player-controls">
+                  <button class="track-play-button" type="button" aria-label="Play Fool Damage"><span class="track-play-icon" aria-hidden="true">▶</span></button>
+                  <span class="track-time" data-current-time>0:00</span>
+                  <input class="track-progress" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Seek Fool Damage" style="--progress: 0%" />
+                  <span class="track-time" data-duration>0:00</span>
+                </div>
+                <p class="track-player-error" role="status" hidden></p>
+              </div>
+              <audio class="track-audio" preload="metadata" src="./public/work/fool-damage.mp3" aria-hidden="true"></audio>
+            </div>
+          </article>
+          <article class="release-card">
+            <span class="release-number">02</span>
+            <img class="release-cover" src="./public/work/negto-star-emblem.png" alt="Negto Star title over a fiery orange and red background" />
+            <div class="release-info">
+              <h3>24 Hard Trap</h3><p>Artist artwork</p><p class="release-price">$9.99</p>
+              <div class="payment-methods" aria-label="Accepted payment methods">
+                <button class="payment-method" type="button" data-payment="Crypto" data-product="24 Hard Trap" data-price="$9.99" data-image="./public/work/crypto-payment.png" aria-label="View Crypto payment details for 24 Hard Trap"><span class="payment-method-logo"><img src="./public/work/crypto-payment.png" alt="" /></span><span>Crypto</span></button>
+                <button class="payment-method" type="button" data-payment="JazzCash" data-product="24 Hard Trap" data-price="$9.99" data-image="./public/work/jazzcash-payment.png" aria-label="View JazzCash payment details for 24 Hard Trap"><span class="payment-method-logo"><img src="./public/work/jazzcash-payment.png" alt="" /></span><span>JazzCash</span></button>
+              </div>
+            </div>
+            <div class="track-player" role="group" aria-label="24 Hard Trap audio player">
+              <img class="track-player-cover" src="./public/work/negto-star-emblem.png" alt="" />
+              <div class="track-player-main">
+                <div class="track-player-heading">
+                  <div class="track-player-track"><span class="track-player-title">24 Hard Trap</span><span class="track-player-artist">Negto Star</span></div>
+                  <span class="track-player-mark" aria-hidden="true">♫</span>
+                </div>
+                <div class="track-player-controls">
+                  <button class="track-play-button" type="button" aria-label="Play 24 Hard Trap"><span class="track-play-icon" aria-hidden="true">▶</span></button>
+                  <span class="track-time" data-current-time>0:00</span>
+                  <input class="track-progress" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Seek 24 Hard Trap" style="--progress: 0%" />
+                  <span class="track-time" data-duration>0:00</span>
+                </div>
+                <p class="track-player-error" role="status" hidden></p>
+              </div>
+              <audio class="track-audio" preload="metadata" src="./public/work/24-hard-trap.mp3" aria-hidden="true"></audio>
+            </div>
+          </article>
+          <article class="release-card">
+            <span class="release-number">03</span>
+            <img class="release-cover" src="./public/work/negto-star-cover.jpg" alt="Negto Star cover art with a close-up portrait" />
+            <div class="release-info">
+              <h3>Eye Flash</h3><p>Cover artwork</p><p class="release-price">$9.99</p>
+              <div class="payment-methods" aria-label="Accepted payment methods">
+                <button class="payment-method" type="button" data-payment="Crypto" data-product="Eye Flash" data-price="$9.99" data-image="./public/work/crypto-payment.png" aria-label="View Crypto payment details for Eye Flash"><span class="payment-method-logo"><img src="./public/work/crypto-payment.png" alt="" /></span><span>Crypto</span></button>
+                <button class="payment-method" type="button" data-payment="JazzCash" data-product="Eye Flash" data-price="$9.99" data-image="./public/work/jazzcash-payment.png" aria-label="View JazzCash payment details for Eye Flash"><span class="payment-method-logo"><img src="./public/work/jazzcash-payment.png" alt="" /></span><span>JazzCash</span></button>
+              </div>
+            </div>
+            <div class="track-player" role="group" aria-label="Eye Flash audio player">
+              <img class="track-player-cover" src="./public/work/negto-star-cover.jpg" alt="" />
+              <div class="track-player-main">
+                <div class="track-player-heading">
+                  <div class="track-player-track"><span class="track-player-title">Eye Flash</span><span class="track-player-artist">Negto Star</span></div>
+                  <span class="track-player-mark" aria-hidden="true">♫</span>
+                </div>
+                <div class="track-player-controls">
+                  <button class="track-play-button" type="button" aria-label="Play Eye Flash"><span class="track-play-icon" aria-hidden="true">▶</span></button>
+                  <span class="track-time" data-current-time>0:00</span>
+                  <input class="track-progress" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Seek Eye Flash" style="--progress: 0%" />
+                  <span class="track-time" data-duration>0:00</span>
+                </div>
+                <p class="track-player-error" role="status" hidden></p>
+              </div>
+              <audio class="track-audio" preload="metadata" src="./public/work/eye-flash.mp3" aria-hidden="true"></audio>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="about-section" id="about">
+        <div class="section-wrap about-inner">
+          <div class="about-label"><p class="eyebrow">A LITTLE ABOUT ME</p><span class="about-stamp">NS<br /><small>✳</small></span></div>
+          <div class="about-copy">
+            <h2>Feeling first.<br />Everything else follows.</h2>
+            <p>From the first spark of an idea to the final mix, I help artists find the sound that feels unmistakably theirs. Open ears, no templates — just honest collaboration and records with a pulse.</p>
+            <div class="service-tags"><span>Music production</span><span>Songwriting</span><span>Arrangement</span><span>Mixing</span></div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-section section-wrap" id="contact">
+        <p class="eyebrow">HAVE A GOOD ONE IN MIND?</p>
+        <h2>Let&apos;s make<br /><span>some noise.</span></h2>
+        <p class="contact-copy">Tell me what you&apos;re working on. I&apos;m always up for a conversation.</p>
+        <div class="subscribe-card">
+          <p class="eyebrow">STUDIO UPDATES</p>
+          <h3>Stay in the loop.</h3>
+          <p class="subscribe-copy">Get occasional updates from Negto Star.</p>
+          <form class="subscribe-form" id="subscribe-form" aria-describedby="subscribe-note">
+            <label>Email address<input name="email" type="email" autocomplete="email" required /></label>
+            <button class="button button-accent subscribe-submit" type="submit">Subscribe <span class="arrow">↗</span></button>
+          </form>
+          <p class="subscribe-note" id="subscribe-note">This opens a pre-filled Gmail draft; your address is shared only if you send it.</p>
+          <p class="subscribe-status" id="subscribe-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-accent" href="https://mail.google.com/mail/?view=cm&amp;to=negto621%40gmail.com" target="_blank" rel="noreferrer" aria-label="Email negto621@gmail.com">E-mail <span class="arrow">↗</span></a>
+          <a class="button button-outline" href="https://linktr.ee/negtostar" target="_blank" rel="noreferrer">More links on Linktree <span class="arrow">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="#home"><img class="brand-logo" src="./public/negto-star-logo.png" alt="" />NEGTO STAR</a>
+      <p>Independent by nature. Intentional by sound.</p>
+      <div class="footer-links">
+        <button class="privacy-link" id="terms-open" type="button">TERMS</button>
+        <button class="privacy-link" id="privacy-open" type="button">PRIVACY</button>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      </div>
+      <span class="copyright">© 2026 NEGTO STAR</span>
+    </footer>
+    <dialog class="privacy-dialog newsletter-dialog" id="newsletter-dialog" aria-labelledby="newsletter-dialog-title">
+      <div class="privacy-dialog-content newsletter-dialog-content">
+        <button class="payment-dialog-close" id="newsletter-close" type="button" aria-label="Close newsletter sign-up">×</button>
+        <p class="eyebrow">NEGTO STAR NOTES</p>
+        <h2 id="newsletter-dialog-title">Stay in the loop.</h2>
+        <p class="newsletter-dialog-copy">Get occasional studio updates. Just your email.</p>
+        <form class="subscribe-form newsletter-form" id="newsletter-form" aria-describedby="newsletter-dialog-note">
+          <label>Email address<input id="newsletter-email" name="email" type="email" autocomplete="email" autofocus required /></label>
+          <button class="button button-accent subscribe-submit" type="submit">Subscribe <span class="arrow">↗</span></button>
+        </form>
+        <p class="subscribe-note" id="newsletter-dialog-note">This opens a pre-filled email draft; your address is shared only if you send it.</p>
+        <p class="subscribe-status" id="newsletter-status" role="status" aria-live="polite"></p>
+        <button class="newsletter-dismiss" id="newsletter-dismiss" type="button">Maybe later</button>
+      </div>
+    </dialog>
+    <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-dialog-title">
+      <div class="privacy-dialog-content">
+        <button class="payment-dialog-close" id="privacy-close" type="button" aria-label="Close privacy notice">×</button>
+        <p class="eyebrow">YOUR INFORMATION</p>
+        <h2 id="privacy-dialog-title">Privacy</h2>
+        <div class="privacy-copy">
+          <h3>Studio updates</h3>
+          <p>The newsletter form opens a pre-filled email draft with your email address. This site does not store or send it. If you choose to send the email, your address is shared with Negto Star at <a href="mailto:negto621@gmail.com">negto621@gmail.com</a> to respond to your request.</p>
+          <h3>Studio assistant</h3>
+          <p>The assistant is a local FAQ preview. Messages are not sent to an AI service by this site.</p>
+          <h3>Payments and external links</h3>
+          <p>This site does not process payments or collect payment credentials. Email and Linktree links open external services, which have their own privacy practices.</p>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="terms-dialog" id="terms-dialog" aria-labelledby="terms-dialog-title">
+      <div class="terms-dialog-content">
+        <button class="payment-dialog-close" id="terms-close" type="button" aria-label="Close terms notice">×</button>
+        <p class="eyebrow">SITE AND PURCHASE INFORMATION</p>
+        <h2 id="terms-dialog-title">Terms</h2>
+        <div class="terms-copy">
+          <h3>Music and artwork</h3>
+          <p>Music and artwork on this site are for preview. Contact Negto Star for permission before using or distributing any material.</p>
+          <h3>Purchases and licenses</h3>
+          <p>Prices and availability must be confirmed before purchase. Beat usage rights vary; get the applicable license terms in writing before using a beat in a release.</p>
+          <h3>Payments</h3>
+          <p>This site does not process payments. Confirm the price and payment details directly with Negto Star before sending funds. Email and Linktree links are provided by external services and subject to their terms.</p>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="payment-dialog" id="payment-dialog" aria-labelledby="payment-dialog-title">
+    <div class="payment-dialog-content">
+      <button class="payment-dialog-close" id="payment-dialog-close" type="button" aria-label="Close payment details">×</button>
+      <span class="payment-dialog-logo"><img id="payment-dialog-logo" src="" alt="" /></span>
+      <p class="eyebrow">PAYMENT DETAILS</p>
+      <h2 id="payment-dialog-title"></h2>
+      <p class="payment-dialog-product">Fool Damage · $9.99</p>
+      <div class="payment-account-details" id="payment-crypto-details" hidden>
+        <span class="payment-account-label">BNB Smart Chain · BEP-20</span>
+        <img class="payment-qr-code" src="./public/work/bnb-smart-chain-qr.svg" alt="QR code for the BNB Smart Chain wallet address" />
+        <p class="payment-account-warning">Send only on BNB Smart Chain (BEP-20). This QR contains the wallet address only, not the payment amount.</p>
+        <code class="payment-account-value">0xb6700C35722bc4eC19AE765cd5222A47351EB140</code>
+        <button class="button button-accent payment-copy-button" id="payment-copy-button" type="button">Copy wallet address</button>
+        <p class="payment-copy-status" id="payment-copy-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="payment-account-details" id="payment-jazzcash-details" hidden>
+        <span class="payment-account-label">JazzCash · IBAN transfer</span>
+        <img class="payment-qr-code" src="./public/work/jazzcash-iban-qr.svg" alt="QR code containing the JazzCash IBAN" />
+        <p class="payment-account-warning">This QR contains the IBAN text only, not a payment request or amount. Verify the recipient and amount in your payment app before sending.</p>
+        <code class="payment-account-value">PK43JCMA2409923221237167</code>
+        <button class="button button-accent payment-copy-button" id="payment-jazzcash-copy-button" type="button">Copy IBAN</button>
+        <p class="payment-copy-status" id="payment-jazzcash-copy-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="payment-qr-notice" id="payment-qr-notice" role="status">
+        <span class="payment-qr-icon" aria-hidden="true">▦</span>
+        <p id="payment-qr-message"></p>
+        <span>Contact Negto Star to get the correct payment QR and details.</span>
+      </div>
+      <a class="button button-accent payment-dialog-email" id="payment-dialog-email" href="mailto:negto621@gmail.com">Request payment details <span class="arrow">↗</span></a>
+    </div>
+    </dialog>
+    <aside class="chat-panel" id="studio-chat" role="dialog" aria-label="Negto Star studio assistant" hidden>
+      <div class="chat-panel-header">
+        <div><p class="eyebrow">NEGTO STAR STUDIO</p><h2>Studio assistant</h2></div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="Close chat">×</button>
+      </div>
+      <div class="chat-log" id="chat-log" role="log" aria-live="polite">
+        <p class="chat-message assistant">Hi! Ask me about music services, bookings, or links.</p>
+      </div>
+      <div class="chat-suggestions" aria-label="Suggested questions">
+        <button class="chat-suggestion" type="button" data-prompt="What services do you offer?">Services</button>
+        <button class="chat-suggestion" type="button" data-prompt="How can I book a session?">Booking</button>
+        <button class="chat-suggestion" type="button" data-prompt="Where are your links?">Links</button>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="visually-hidden" for="chat-message">Ask the studio assistant</label>
+        <input id="chat-message" name="message" placeholder="Ask a question..." autocomplete="off" />
+        <button class="chat-send" id="chat-send" type="submit" aria-label="Send message" disabled>↑</button>
+      </form>
+      <p class="chat-disclaimer">Quick FAQ preview; no AI service is connected.</p>
+    </aside>
+    <button class="chat-launcher" id="chat-launcher" type="button" aria-label="Open studio chat" aria-expanded="false" aria-controls="studio-chat">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+        <path d="M4 5.75A2.75 2.75 0 0 1 6.75 3h10.5A2.75 2.75 0 0 1 20 5.75v7.5A2.75 2.75 0 0 1 17.25 16H11l-5.5 4v-4.2A2.75 2.75 0 0 1 4 13.25z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M8 8h8M8 11.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+      </svg>
+      <span>Chat</span>
+    </button>
+    <script>
+      const siteHeader = document.querySelector(".site-header");
+      let previousScrollY = window.scrollY;
+      let scrollFrame = null;
+
+      window.addEventListener("scroll", () => {
+        if (scrollFrame !== null) return;
+        scrollFrame = window.requestAnimationFrame(() => {
+          scrollFrame = null;
+          const currentScrollY = window.scrollY;
+          const scrollDelta = currentScrollY - previousScrollY;
+
+          if (currentScrollY < 96 || scrollDelta < -6) {
+            siteHeader.classList.remove("is-hidden");
+          } else if (scrollDelta > 6) {
+            siteHeader.classList.add("is-hidden");
+          }
+
+          previousScrollY = currentScrollY;
+        });
+      }, { passive: true });
+      siteHeader.addEventListener("focusin", () => siteHeader.classList.remove("is-hidden"));
+
+      const themeToggle = document.getElementById("theme-toggle");
+      themeToggle.addEventListener("click", () => {
+        const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = theme;
+        const label = `Switch to ${theme === "dark" ? "light" : "dark"} mode`;
+        themeToggle.setAttribute("aria-label", label);
+        themeToggle.setAttribute("title", label);
+        themeToggle.setAttribute("aria-pressed", String(theme === "light"));
+        themeToggle.textContent = theme === "dark" ? "☼" : "☾";
+        const themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) themeColor.setAttribute("content", theme === "light" ? "#f4f7fc" : "#0a1020");
+      });
+
+      const newsletterDialog = document.getElementById("newsletter-dialog");
+      newsletterDialog.showModal();
+      document.getElementById("newsletter-close").addEventListener("click", () => newsletterDialog.close());
+      document.getElementById("newsletter-dismiss").addEventListener("click", () => newsletterDialog.close());
+      newsletterDialog.addEventListener("click", (event) => {
+        if (event.target === newsletterDialog) newsletterDialog.close();
+      });
+
+      const privacyDialog = document.getElementById("privacy-dialog");
+      document.getElementById("privacy-open").addEventListener("click", () => privacyDialog.showModal());
+      document.getElementById("privacy-close").addEventListener("click", () => privacyDialog.close());
+      privacyDialog.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          privacyDialog.close();
+        }
+      });
+      privacyDialog.addEventListener("click", (event) => {
+        if (event.target === privacyDialog) privacyDialog.close();
+      });
+
+      const termsDialog = document.getElementById("terms-dialog");
+      document.getElementById("terms-open").addEventListener("click", () => termsDialog.showModal());
+      document.getElementById("terms-close").addEventListener("click", () => termsDialog.close());
+      termsDialog.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          termsDialog.close();
+        }
+      });
+      termsDialog.addEventListener("click", (event) => {
+        if (event.target === termsDialog) termsDialog.close();
+      });
+
+      const paymentDialog = document.getElementById("payment-dialog");
+      document.querySelectorAll(".payment-method").forEach((button) => {
+        button.addEventListener("click", () => {
+          const method = button.dataset.payment;
+          const isCrypto = method === "Crypto";
+          const isJazzCash = method === "JazzCash";
+          const product = button.dataset.product;
+          const price = button.dataset.price;
+          document.getElementById("payment-dialog-title").textContent = method;
+          document.querySelector(".payment-dialog-product").textContent = `${product} · ${price}`;
+          document.getElementById("payment-dialog-logo").src = button.dataset.image;
+          document.getElementById("payment-crypto-details").hidden = !isCrypto;
+          document.getElementById("payment-jazzcash-details").hidden = !isJazzCash;
+          document.getElementById("payment-qr-notice").hidden = isCrypto || isJazzCash;
+          document.getElementById("payment-dialog-email").hidden = isCrypto || isJazzCash;
+          document.getElementById("payment-copy-status").textContent = "";
+          document.getElementById("payment-jazzcash-copy-status").textContent = "";
+          document.getElementById("payment-qr-message").textContent =
+            `A verified ${method} QR code hasn't been added yet.`;
+          const emailUrl = new URL("mailto:negto621@gmail.com");
+          emailUrl.searchParams.set("subject", `${method} payment QR for ${product}`);
+          emailUrl.searchParams.set(
+            "body",
+            `Hi Negto Star,\n\nPlease send me the ${method} payment QR/details for ${product} (${price}).`,
+          );
+          document.getElementById("payment-dialog-email").href = emailUrl.toString();
+          paymentDialog.showModal();
+        });
+      });
+      async function copyPaymentValue(value, label, statusId) {
+        try {
+          if (!navigator.clipboard?.writeText) throw new Error("Clipboard API is unavailable.");
+          await navigator.clipboard.writeText(value);
+          document.getElementById(statusId).textContent = `${label} copied.`;
+        } catch (error) {
+          console.error(`Could not copy ${label.toLowerCase()}.`, error);
+          document.getElementById(statusId).textContent =
+            `Copy failed. Select and copy the ${label.toLowerCase()} above.`;
+        }
+      }
+      document.getElementById("payment-copy-button").addEventListener("click", () =>
+        copyPaymentValue("0xb6700C35722bc4eC19AE765cd5222A47351EB140", "Wallet address", "payment-copy-status"),
+      );
+      document.getElementById("payment-jazzcash-copy-button").addEventListener("click", () =>
+        copyPaymentValue("PK43JCMA2409923221237167", "IBAN", "payment-jazzcash-copy-status"),
+      );
+      document.getElementById("payment-dialog-close").addEventListener("click", () => paymentDialog.close());
+      paymentDialog.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          paymentDialog.close();
+        }
+      });
+      paymentDialog.addEventListener("click", (event) => {
+        if (event.target === paymentDialog) paymentDialog.close();
+      });
+
+      const musicToggle = document.getElementById("music-toggle");
+      const musicLabel = musicToggle.querySelector(".music-label");
+      const musicStatus = document.getElementById("music-status");
+      let musicPlayer = null;
+
+      function createAmbientPlayer() {
+        const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextConstructor) {
+          throw new Error("Background music is not supported by this browser.");
+        }
+
+        const context = new AudioContextConstructor();
+        const master = context.createGain();
+        const notes = [261.63, 329.63, 392, 523.25, 392, 329.63, 293.66, 349.23, 440, 587.33, 440, 349.23];
+        let noteIndex = 0;
+        let isPlaying = false;
+        let timer;
+        master.gain.value = 0.12;
+        master.connect(context.destination);
+
+        function playNextNote() {
+          if (!isPlaying) return;
+          const now = context.currentTime;
+          const oscillator = context.createOscillator();
+          const envelope = context.createGain();
+          oscillator.type = "sine";
+          oscillator.frequency.value = notes[noteIndex];
+          envelope.gain.setValueAtTime(0.0001, now);
+          envelope.gain.exponentialRampToValueAtTime(0.2, now + 0.05);
+          envelope.gain.exponentialRampToValueAtTime(0.0001, now + 0.62);
+          oscillator.connect(envelope);
+          envelope.connect(master);
+          oscillator.start(now);
+          oscillator.stop(now + 0.64);
+          noteIndex = (noteIndex + 1) % notes.length;
+          timer = window.setTimeout(playNextNote, 680);
+        }
+
+        return {
+          async start() {
+            await context.resume();
+            isPlaying = true;
+            playNextNote();
+          },
+          stop() {
+            isPlaying = false;
+            window.clearTimeout(timer);
+            if (context.state === "closed") return;
+            master.gain.cancelScheduledValues(context.currentTime);
+            master.gain.setTargetAtTime(0.0001, context.currentTime, 0.15);
+            window.setTimeout(() => {
+              if (context.state !== "closed") context.close();
+            }, 500);
+          },
+        };
+      }
+
+      musicToggle.addEventListener("click", async () => {
+        if (musicPlayer) {
+          musicPlayer.stop();
+          musicPlayer = null;
+          musicToggle.setAttribute("aria-label", "Turn light music on");
+          musicToggle.setAttribute("title", "Turn light music on");
+          musicToggle.setAttribute("aria-pressed", "false");
+          musicToggle.classList.remove("is-playing");
+          musicLabel.textContent = "Off";
+          musicStatus.textContent = "Background music off.";
+          return;
+        }
+
+        musicToggle.disabled = true;
+        let player;
+        try {
+          player = createAmbientPlayer();
+          await player.start();
+          musicPlayer = player;
+          musicToggle.setAttribute("aria-label", "Turn light music off");
+          musicToggle.setAttribute("title", "Turn light music off");
+          musicToggle.setAttribute("aria-pressed", "true");
+          musicToggle.classList.add("is-playing");
+          musicLabel.textContent = "On";
+          musicStatus.textContent = "Soft background music on.";
+        } catch (error) {
+          if (player) player.stop();
+          musicStatus.textContent = error instanceof Error ? error.message : "Could not start background music.";
+          console.error(error);
+        } finally {
+          musicToggle.disabled = false;
+        }
+      });
+
+      document.querySelectorAll(".track-player").forEach((player) => {
+        const audio = player.querySelector(".track-audio");
+        const playButton = player.querySelector(".track-play-button");
+        const playIcon = player.querySelector(".track-play-icon");
+        const progress = player.querySelector(".track-progress");
+        const currentTime = player.querySelector("[data-current-time]");
+        const duration = player.querySelector("[data-duration]");
+        const errorMessage = player.querySelector(".track-player-error");
+        const title = player.querySelector(".track-player-title").textContent;
+
+        function formatTime(seconds) {
+          if (!Number.isFinite(seconds)) return "0:00";
+          return `${Math.floor(seconds / 60)}:${Math.floor(seconds % 60).toString().padStart(2, "0")}`;
+        }
+
+        function updateProgress() {
+          const value = audio.currentTime || 0;
+          progress.value = String(value);
+          progress.style.setProperty("--progress", `${durationValue ? (value / durationValue) * 100 : 0}%`);
+          currentTime.textContent = formatTime(value);
+        }
+
+        let durationValue = 0;
+        audio.addEventListener("loadedmetadata", () => {
+          durationValue = Number.isFinite(audio.duration) ? audio.duration : 0;
+          progress.max = String(durationValue);
+          progress.disabled = durationValue === 0;
+          duration.textContent = formatTime(durationValue);
+          updateProgress();
+        });
+        audio.addEventListener("timeupdate", updateProgress);
+        audio.addEventListener("play", () => {
+          playIcon.textContent = "Ⅱ";
+          playButton.setAttribute("aria-label", `Pause ${title}`);
+        });
+        audio.addEventListener("pause", () => {
+          playIcon.textContent = "▶";
+          playButton.setAttribute("aria-label", `Play ${title}`);
+        });
+        audio.addEventListener("ended", () => {
+          audio.currentTime = 0;
+          updateProgress();
+        });
+        audio.addEventListener("error", () => {
+          errorMessage.textContent = "Audio could not be loaded. Please try again later.";
+          errorMessage.hidden = false;
+        });
+        playButton.addEventListener("click", async () => {
+          errorMessage.hidden = true;
+          if (audio.paused) {
+            try {
+              await audio.play();
+            } catch (error) {
+              errorMessage.textContent = "Audio could not be played. Try again in a moment.";
+              errorMessage.hidden = false;
+              console.error(error);
+            }
+          } else {
+            audio.pause();
+          }
+        });
+        progress.addEventListener("input", () => {
+          audio.currentTime = Number(progress.value);
+          updateProgress();
+        });
+      });
+
+      const chatLauncher = document.getElementById("chat-launcher");
+      const chatPanel = document.getElementById("studio-chat");
+      const chatInput = document.getElementById("chat-message");
+      const chatLog = document.getElementById("chat-log");
+      const chatSend = document.getElementById("chat-send");
+      const chatForm = document.getElementById("chat-form");
+
+      function getStudioReply(question) {
+        const message = question.toLowerCase();
+        if (["book", "booking", "session", "contact", "email"].some((word) => message.includes(word))) {
+          return "For bookings, email negto621@gmail.com or use the E-mail button in Contact.";
+        }
+        if (["service", "produce", "production", "song", "arrange", "mix"].some((word) => message.includes(word))) {
+          return "Negto Star offers music production, songwriting, arrangement, and mixing.";
+        }
+        if (["link", "social", "instagram"].some((word) => message.includes(word))) {
+          return "Find Negto Star's links at https://linktr.ee/negtostar.";
+        }
+        return "I can help with services, bookings, and links. Try one of the quick questions below.";
+      }
+
+      function addChatMessage(role, text) {
+        const message = document.createElement("p");
+        message.className = `chat-message ${role}`;
+        message.textContent = text;
+        chatLog.appendChild(message);
+        chatLog.scrollTop = chatLog.scrollHeight;
+      }
+
+      function sendChatMessage(text) {
+        const question = text.trim();
+        if (!question) return;
+        addChatMessage("user", question);
+        addChatMessage("assistant", getStudioReply(question));
+        chatInput.value = "";
+        chatSend.disabled = true;
+      }
+
+      chatLauncher.addEventListener("click", () => {
+        const isOpen = chatPanel.hidden;
+        chatPanel.hidden = !isOpen;
+        chatLauncher.setAttribute("aria-expanded", String(isOpen));
+        chatLauncher.setAttribute("aria-label", isOpen ? "Close studio chat" : "Open studio chat");
+        if (isOpen) chatInput.focus();
+      });
+      document.getElementById("chat-close").addEventListener("click", () => {
+        chatPanel.hidden = true;
+        chatLauncher.setAttribute("aria-expanded", "false");
+        chatLauncher.setAttribute("aria-label", "Open studio chat");
+        chatLauncher.focus();
+      });
+      chatInput.addEventListener("input", () => {
+        chatSend.disabled = !chatInput.value.trim();
+      });
+      chatForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        sendChatMessage(chatInput.value);
+      });
+      document.querySelectorAll(".chat-suggestion").forEach((button) => {
+        button.addEventListener("click", () => sendChatMessage(button.dataset.prompt));
+      });
+
+      function handleSubscribeSubmit(event, statusElement, closeOnSuccess) {
+        event.preventDefault();
+        const formData = new FormData(event.currentTarget);
+        const composeUrl = new URL("https://mail.google.com/mail/?view=cm&to=negto621%40gmail.com");
+        composeUrl.searchParams.set("fs", "1");
+        composeUrl.searchParams.set("su", "Negto Star subscription");
+        composeUrl.searchParams.set(
+          "body",
+          `Please subscribe me to Negto Star updates.\n\nEmail: ${formData.get("email")}`,
+        );
+        const draftWindow = window.open(composeUrl.toString(), "_blank");
+        if (!draftWindow) {
+          statusElement.textContent = "Your browser blocked the Gmail draft. Please allow pop-ups and try again.";
+          return;
+        }
+        draftWindow.opener = null;
+        statusElement.textContent = "Gmail draft opened. Send it to complete your subscription.";
+        if (closeOnSuccess) newsletterDialog.close();
+      }
+
+      document.getElementById("subscribe-form").addEventListener("submit", (event) => {
+        handleSubscribeSubmit(event, document.getElementById("subscribe-status"), false);
+      });
+      document.getElementById("newsletter-form").addEventListener("submit", (event) => {
+        handleSubscribeSubmit(event, document.getElementById("newsletter-status"), true);
+      });
+    </script>
+  </body>
+</html>
